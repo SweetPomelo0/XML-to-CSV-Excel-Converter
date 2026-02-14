@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+  <book id="B-001" category="fiction">
+    <title>The Last Shore</title>
+    <author>Alice Monroe</author>
+    <price>12.99</price>
+    <stock>42</stock>
+    <sku>00123</sku>
+    <published>2024-08-10</published>
+    <tags>
+      <tag>novel</tag>
+      <tag>bestseller</tag>
+    </tags>
+    <ratings>
+      <rating source="app">4.8</rating>
+      <rating source="web">4.7</rating>
+    </ratings>
+    <publisher>
+      <name>Northwind Press</name>
+      <location>New York</location>
+    </publisher>
+  </book>
+
+  <book id="B-002" category="non-fiction">
+    <title>Data by Design</title>
+    <author>Brian Scott</author>
+    <price>21.50</price>
+    <stock>7</stock>
+    <sku>00007</sku>
+    <published>2023-11-02</published>
+    <tags>
+      <tag>technology</tag>
+      <tag>analytics</tag>
+      <tag>product</tag>
+    </tags>
+    <ratings>
+      <rating source="app">4.4</rating>
+      <rating source="web">4.6</rating>
+    </ratings>
+    <publisher>
+      <name>Signal House</name>
+      <location>San Francisco</location>
+    </publisher>
+  </book>
+
+  <book id="B-003" category="fiction">
+    <title>White Lanterns</title>
+    <author>Carla Nunez</author>
+    <price>9.00</price>
+    <stock>0</stock>
+    <sku>01000</sku>
+    <published>2025-01-15</published>
+    <tags>
+      <tag>mystery</tag>
+    </tags>
+    <ratings>
+      <rating source="app">4.1</rating>
+    </ratings>
+    <publisher>
+      <name>Open Harbor</name>
+      <location>Seattle</location>
+    </publisher>
+  </book>
+
+  <book id="B-002" category="non-fiction">
+    <title>Data by Design</title>
+    <author>Brian Scott</author>
+    <price>21.50</price>
+    <stock>7</stock>
+    <sku>00007</sku>
+    <published>2023-11-02</published>
+    <tags>
+      <tag>technology</tag>
+      <tag>analytics</tag>
+      <tag>product</tag>
+    </tags>
+    <ratings>
+      <rating source="app">4.4</rating>
+      <rating source="web">4.6</rating>
+    </ratings>
+    <publisher>
+      <name>Signal House</name>
+      <location>San Francisco</location>
+    </publisher>
+  </book>
+
+  <book id="B-003" category="fiction">
+    <title>White Lanterns</title>
+    <author>Carla Nunez</author>
+    <price>9.00</price>
+    <stock>0</stock>
+    <sku>01000</sku>
+    <published>2025-01-15</published>
+    <tags>
+      <tag>mystery</tag>
+    </tags>
+    <ratings>
+      <rating source="app">4.1</rating>
+    </ratings>
+    <publisher>
+      <name>Open Harbor</name>
+      <location>Seattle</location>
+    </publisher>
+  </book>
+
+  <book id="B-003" category="fiction">
+    <title>White Lanterns</title>
+    <author>Carla Nunez</author>
+    <price>9.00</price>
+    <stock>0</stock>
+    <sku>01000</sku>
+    <published>2025-01-15</published>
+    <tags>
+      <tag>mystery</tag>
+    </tags>
+    <ratings>
+      <rating source="app">4.1</rating>
+    </ratings>
+    <publisher>
+      <name>Open Harbor</name>
+      <location>Seattle</location>
+    </publisher>
+  </book>
+</catalog>
