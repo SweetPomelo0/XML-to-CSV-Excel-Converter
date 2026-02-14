@@ -1,4 +1,4 @@
-const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://xml-to-csv-cuteerha.vercel.app").replace(
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://xml-to-csv-cathy.vercel.app").replace(
   /\/$/,
   "",
 );

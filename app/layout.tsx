@@ -12,7 +12,7 @@ const jetBrainsMono = JetBrains_Mono({
   variable: "--font-jetbrains-mono",
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://xml-to-csv.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://xml-to-csv-cathy.vercel.app";
 const siteTitle = "XML to CSV / Excel Converter | Free Online XML Converter";
 const siteDescription =
   "Convert XML to CSV or Excel instantly in your browser. Private, fast, and fully client-side with no server uploads.";
