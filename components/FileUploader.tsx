@@ -58,10 +58,10 @@ export function FileUploader({
         </div>
       ) : (
         <label
-          className={`mt-2 flex cursor-pointer flex-col items-start justify-center rounded-md border border-dashed px-3 py-5 text-left text-sm font-medium transition ${
+          className={`relative mt-2 flex min-h-[132px] cursor-pointer flex-col items-center justify-center overflow-hidden rounded-lg border-2 border-dashed px-4 py-5 text-center transition ${
             isDragActive
               ? "border-[#0b5cab] bg-[#eaf3fd] text-slate-900"
-              : "border-[#cad5e2] bg-[#f8fafc] text-slate-700 hover:border-[#5190ca] hover:bg-[#f1f7ff]"
+              : "border-[#80add7] bg-[#f4f9ff] text-slate-800 hover:border-[#0b5cab] hover:bg-[#eaf3fd]"
           }`}
           onDragOver={(event) => {
             event.preventDefault();
@@ -98,8 +98,15 @@ export function FileUploader({
             }}
             disabled={isLoading}
           />
-          <span className="w-full">{isLoading ? "Processing file..." : "Choose XML file"}</span>
-          <span className="mt-1 w-full text-xs font-normal text-slate-500">or drag and drop it here</span>
+          <span className="absolute left-0 top-0 inline-flex h-7 items-center rounded-br-md bg-[#0b5cab] px-3 text-[11px] font-semibold text-white shadow-sm">
+            Click to Upload
+          </span>
+          <span className="w-full px-2 text-base font-semibold text-slate-900">
+            {isLoading ? "Processing file..." : "Choose XML file"}
+          </span>
+          <span className="mt-1 w-full text-sm text-slate-600">
+            {isLoading ? "Please wait..." : "or drag and drop it here"}
+          </span>
         </label>
       )}
 

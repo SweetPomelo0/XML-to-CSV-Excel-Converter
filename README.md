@@ -38,14 +38,21 @@ npm run build
 3. Keep default framework settings (`Next.js`).
 4. Deploy.
 
+Recommended production site URL:
+
+`https://xml-to-csv-cathy.vercel.app`
+
 ## Current UI/Feature Behavior
 
 - Single `.xml` file only
 - Click upload or drag-and-drop upload
+- Upload area includes a top-left CTA label (`Click to Upload`) and centered guidance text
 - After file selection, uploader shows the current file card with remove (`x`) action
 - Left panel: File Upload, Options, Export
 - Right panel: Preview table
 - Preview displays first 50 rows with horizontal/vertical scrolling
+- Compact table rows for higher data density
+- Header includes a single top-right GitHub button
 - CSV export (UTF-8 with BOM) and XLSX export
 
 ### Options

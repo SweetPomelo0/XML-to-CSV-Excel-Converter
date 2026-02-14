@@ -13,6 +13,7 @@ import { formatFileSize, parseXml } from "@/lib/parseXml";
 import { DEFAULT_MAX_FILE_SIZE_BYTES, type UploadedFileMeta } from "@/types";
 
 const ONLY_XML_ERROR = "Only .xml files are supported.";
+const GITHUB_PROFILE_URL = "https://github.com/SweetPomelo0";
 
 function buildParseErrorMessage(message: string, line?: number, column?: number): string {
   if (typeof line === "number" && typeof column === "number") {
@@ -144,7 +145,15 @@ export default function HomePage() {
   return (
     <div className="min-h-screen px-3 py-5 sm:px-4 sm:py-6">
       <main className="mx-auto flex w-full max-w-[960px] flex-col gap-3">
-        <header className="text-center">
+        <header className="relative text-center">
+          <a
+            href={GITHUB_PROFILE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="absolute right-0 top-0 rounded-md bg-[#0b5cab] px-3 py-1.5 text-sm font-semibold text-white transition hover:bg-[#094b8a]"
+          >
+            GitHub
+          </a>
           <p className="mx-auto mb-2 inline-flex rounded-full border border-[#c9d8ea] bg-[#f2f7fe] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.08em] text-[#0b5cab]">
             Browser-Only Tool
           </p>
@@ -211,6 +220,15 @@ export default function HomePage() {
 
         <footer className="pb-1 pt-1 text-center text-xs text-slate-500">
           Built for Vercel deployment. Supports UTF-8/UTF-16 XML conversion to CSV and Excel.
+          {" | "}
+          <a
+            href={GITHUB_PROFILE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-[#0b5cab] underline underline-offset-2 hover:text-[#094b8a]"
+          >
+            github.com/SweetPomelo0
+          </a>
         </footer>
       </main>
     </div>

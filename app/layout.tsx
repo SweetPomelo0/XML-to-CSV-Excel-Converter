@@ -21,6 +21,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: siteTitle,
   description: siteDescription,
+  verification: {
+    google: "UXeSjPRmtX5kloll-gV3GungHWvIT2Dbhyt2M7LigRY",
+  },
   alternates: {
     canonical: "/",
   },
