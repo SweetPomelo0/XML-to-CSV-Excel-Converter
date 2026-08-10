@@ -2,6 +2,8 @@
 
 A fully client-side English web tool built with Next.js that converts XML files to CSV or Excel directly in the browser.
 
+[![XMLToCSV web application screenshot](public/screenshots/xml-to-csv-converter.png)](https://xml-to-csv-cathy.vercel.app)
+
 ## Project Introduction
 
 XMLToCSV parses XML, flattens nested structures into rows, previews the first 50 rows, and exports data as CSV or XLSX.
