@@ -13,7 +13,7 @@ import { formatFileSize, parseXml } from "@/lib/parseXml";
 import { DEFAULT_MAX_FILE_SIZE_BYTES, type UploadedFileMeta } from "@/types";
 
 const ONLY_XML_ERROR = "Only .xml files are supported.";
-const GITHUB_PROFILE_URL = "https://github.com/SweetPomelo0";
+const GITHUB_REPOSITORY_URL = "https://github.com/HeyClioo/xml-to-csv";
 
 function buildParseErrorMessage(message: string, line?: number, column?: number): string {
   if (typeof line === "number" && typeof column === "number") {
@@ -147,7 +147,7 @@ export default function HomePage() {
       <main className="mx-auto flex w-full max-w-[960px] flex-col gap-3">
         <header className="relative text-center">
           <a
-            href={GITHUB_PROFILE_URL}
+            href={GITHUB_REPOSITORY_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="absolute right-0 top-0 rounded-md bg-[#0b5cab] px-3 py-1.5 text-sm font-semibold text-white transition hover:bg-[#094b8a]"
@@ -222,12 +222,12 @@ export default function HomePage() {
           Built for Vercel deployment. Supports UTF-8/UTF-16 XML conversion to CSV and Excel.
           {" | "}
           <a
-            href={GITHUB_PROFILE_URL}
+            href={GITHUB_REPOSITORY_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="font-semibold text-[#0b5cab] underline underline-offset-2 hover:text-[#094b8a]"
           >
-            github.com/SweetPomelo0
+            github.com/HeyClioo/xml-to-csv
           </a>
         </footer>
       </main>
